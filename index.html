@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131c"><title>WoW Forever — Gear Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">W</span><span><strong>GEAR TRACKER</strong><small>WOW FOREVER</small></span></a><span class="phase-pill">PRE-RAID · REALISTIC</span></header>
+  <section class="intro"><p class="eyebrow">ПОДГОТОВКА К РЕЙДАМ</p><h1>Собери свой <span>Pre-Raid</span></h1><p class="intro-copy">Выбери специализацию, чтобы увидеть экипировку, источники и прогресс фарма.</p></section>
+  <section class="class-picker" aria-label="Выбор специализации" id="classPicker"></section>
+  <section class="tracker" id="tracker" hidden>
+    <div class="tracker-heading"><div><p class="eyebrow" id="classEyebrow"></p><h2 id="classTitle"></h2></div><div class="progress-box"><strong id="progressCount">0 / 0</strong><span>получено</span></div></div>
+    <nav class="view-tabs"><button class="tab active" data-view="slots">По слотам</button><button class="tab" data-view="dungeons">По подземельям</button></nav>
+    <div class="toolbar"><label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Найти предмет или босса…"></label><label class="filter-wrap"><span>Подземелье</span><select id="dungeonFilter"><option value="">Все источники</option></select></label></div>
+    <div id="content" class="content"></div><p class="storage-note">Прогресс сохраняется в этом браузере на вашем устройстве.</p>
+  </section>
+  <footer>Pre-Raid · Realistic · WoW Forever</footer>
+</main>
+<script src="data.js"></script><script src="data-import.js"></script><script src="app.js"></script>
+</body></html>
